@@ -62,3 +62,4 @@ Turn on Snapshots before you revise anything, and take one manually at the end o
 Scrivener is a trademark of Literature and Latte. Scrivener IOS Pro is an independent listing and is not affiliated with or endorsed by the trademark owner. Feature behaviour may differ between releases.
 
 <!-- m:35e17e8128 -->
+
